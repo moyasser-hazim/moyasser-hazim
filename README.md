@@ -18,7 +18,7 @@ My interest in mobile development started in 2019, when I set out to build my fi
 - 💼 Currently working at **T-Ship**
 - 📱 I build cross-platform mobile apps with **Flutter**
 - 🌐 I build web frontends with **React** and **Next.js**
-- ⚙️ I build backends and APIs with **NestJS** and **Firebase**
+- ⚙️ I build backends and APIs with **NestJS**
 - 🎨 I care about clean UX/UI and smooth animations
 - 📫 Reach me at **moyasser.hazim@gmail.com**
 
