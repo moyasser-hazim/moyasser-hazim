@@ -11,11 +11,10 @@
 
 ## 🙋 About me
 
-I'm a software engineer at **T-Ship**. I build and design great digital experiences across the whole stack: **mobile apps**, **web frontends** and the **backends** behind them.
+I'm a software engineer. I build and design great digital experiences across the whole stack: **mobile apps**, **web frontends** and the **backends** behind them.
 
 My interest in mobile development started in 2019, when I set out to build my first app. Since then I've worked at an agency, a start-up and a large corporation. My goal stays the same: products that look great and work well.
 
-- 💼 Currently working at **T-Ship**
 - 📱 I build cross-platform mobile apps with **Flutter**
 - 🌐 I build web frontends with **React** and **Next.js**
 - ⚙️ I build backends and APIs with **NestJS**
